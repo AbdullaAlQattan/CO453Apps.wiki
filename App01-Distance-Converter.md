@@ -66,8 +66,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. Could be much better if the user could choose what are the units they would like to convert from and to.
+2. Could've made it better looking by adding designs.
+3. Could've added more units.
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
