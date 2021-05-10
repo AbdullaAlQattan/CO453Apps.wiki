@@ -75,4 +75,4 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 2. Could've made it better looking by adding designs.
 3. Could've added more units.
 4. Each conversion can be placed on a separate web page in the web app.
-5. Dynamic choice can be used in web app.
+5. Dynamic choice of selecting units can be used in web app.
