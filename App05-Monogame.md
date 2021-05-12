@@ -54,6 +54,6 @@ The majority of the marks > 70% are for a simple working game.
 *The student should add five limitations or useful extensions that could be added to the application*
 1. General Class for a general sprite. 
 2. Right arrow can move in circles while the left cant.
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. When you start the game, instructions should pop up.
+4. The space shot can have multiple types of bombs.
+5. Time limit for playing the game.
