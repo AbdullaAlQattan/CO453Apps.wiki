@@ -57,8 +57,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. 
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. We can add a drop-down box to select the units.
+2. If both units are not imperial error an message will pop up.
+3. All consists should be taken to a separate class.
+4. We didn't consider different units like grams.
+5. Take units from different classes should also produce its BMI.
