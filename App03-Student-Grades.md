@@ -36,5 +36,5 @@ The first version of this application will allow a tutor to enter a single mark 
 1. Accepting the name of the student dynamically will enable calculating the grades for any class of students.
 2. Inputting grades with fraction value.
 3. Accepting the number of students in a class can be made dynamically.
-4. Calculating the grade profile for the percentage can be done using constant in formula.
-5. calculate the top 3 students in each class.
+4. Calculate the top 3 grades in each class.
+5. Calculate the top 3 students in each class.
