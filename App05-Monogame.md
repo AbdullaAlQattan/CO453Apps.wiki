@@ -16,14 +16,13 @@ or
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 The game must contain the following general features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-2. As the player proceeds their score can be increased by certain acts.
-3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-4. There should be graphical setting or background for the game.
-5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
-6. One extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
-7. If working in teams the game must contain one level for each team member (e.g. team of 3 needs three levels)
+1. The user can move the spaceship around the screen to collect the coins.
+2. The asteroids will move randomly to stop the spaceship before achieving the objectives.
+2. As the player collects more coins their score goes higher.
+3. Every time the spaceship collides with the astroids the users health goes down.
+4. The game takes place in the galaxy where you can find the spaceship along with the asteroids and coins.
+5. The game will detect if there was a collision between the spaceship and the asteroids.
+6. There are sound effects when you hit the asteroids and coins also, as the spaceship can move in all directions.
 
 #  Extra Features
 By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
