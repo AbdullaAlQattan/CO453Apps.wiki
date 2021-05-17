@@ -17,7 +17,7 @@ or
 
 The game must contain the following general features
 1. The user can move the spaceship around the screen to collect the coins.
-2. The asteroids will move randomly to stop the spaceship before achieving the objectives.
+2. The asteroids will move from the right side to the left, they will come out randomly.
 2. As the player collects more coins their score goes higher.
 3. Every time the spaceship collides with the astroids the users health goes down.
 4. The game takes place in the galaxy where you can find the spaceship along with the asteroids and coins.
