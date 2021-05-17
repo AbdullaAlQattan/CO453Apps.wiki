@@ -59,6 +59,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should add five limitations or useful extensions that could be added to the application*
 1. We can add a drop-down box to select the units.
 2. If both units are not imperial error an message will pop up.
-3. All consists should be taken to a separate class.
-4. We didn't consider different units like grams.
-5. Take units from different classes should also produce its BMI.
+3. Add in different gender.
+4. Add in ethnic groups.
+5. Add in a class for adults and another for children.
