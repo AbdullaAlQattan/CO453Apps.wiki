@@ -23,15 +23,7 @@ The game must contain the following general features
 4. The game takes place in the galaxy where you can find the spaceship along with the asteroids and coins.
 5. The game will detect if there was a collision between the spaceship and the asteroids.
 6. There are sound effects when you hit the asteroids and coins also, as the spaceship can move in all directions.
-
-#  Extra Features
-By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
-1. Player or other Sprite moves in all directions.
-2. Sprites with a single animation
-3. Sprites with one animation for each of 4 directions.
-4. Sprites with unlimited animations.
-5. Firing projectiles or spawning enemies.
-6. Spawning animated enemies.     
+7. The coins will appear in a random position.
 
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
