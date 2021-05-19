@@ -37,7 +37,15 @@ The majority of the marks > 70% are for a simple working game.
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+
+![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-19%20at%2014.47.05.png)
+
+![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-19%20at%2014.47.26.png)
+
+![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-19%20at%2014.47.43.png)
+
+![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-19%20at%2014.48.23.png)
+
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
