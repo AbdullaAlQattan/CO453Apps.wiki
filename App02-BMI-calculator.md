@@ -52,6 +52,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
+Metric Units
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | Nearest decimal |
@@ -64,6 +65,20 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 08 | highest obese | H=1.54, W=84.1 | 39 | 35.46 | Eror |
 | 09 | lowest extremely obese | H=1.54, W=90.9 | 40 | 38.32 | Rounded up |
 | 10 | highest extremely obese | H=1.52, W=95.5 | 42 | 41.32 | Nearest decimal |
+
+Imperial Units
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | lowest underweight | H=6'4", W=100 | 12 | 12.17 | Nearest decimal |
+| 02 | highest underweight | H=5'2", W=100 | 18 | 18.28 | Nearest decimal |
+| 03 | lowest normal | H= 5'3", W=125 | 18 | 22.14 | Eror |
+| 04 | highest normal | H=5'3", W=130 | 24 | 23.02 | Nearest decimal |
+| 05 | lowest overweight | H=5'0", W=155 | 25 | 30.26 | Eror |
+| 06 | highest overweight | H=5'2", W=165 | 29 | 30.17 | Nearest decimal |
+| 07 | lowest obese | H=5'2", W=175 | 30 | 30.004 | Nearest decimal |
+| 08 | highest obese | H=5'1", W=185 | 39 | 34.95 | Eror |
+| 09 | lowest extremely obese | H=5'1", W=200 | 40 | 37.75 | Eror |
+| 10 | highest extremely obese | H=5'0", W=210 | 42 | 41.008 | Nearest decimal |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
