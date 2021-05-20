@@ -51,8 +51,8 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. 
+1. Upgrade the spaceships to different levels.
 2. Right arrow can move in circles while the left cant.
 3. When you start the game, instructions should pop up.
-4. The space ship can have multiple types of bombs.
+4. The spaceship can have multiple types of bombs.
 5. Time limit for playing the game.
