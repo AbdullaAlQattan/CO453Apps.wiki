@@ -57,14 +57,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |:---:|-----|------|------|------|------|
 | 01 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
 | 02 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
-| 03 | lowest normal | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
-| 04 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
-| 05 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
-| 06 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
-| 07 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
-| 08 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
-| 09 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
-| 10 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
+| 03 | lowest normal | H= 1.6, W=45.5 | 18 | | nearst decimal |
+| 04 | highest normal | H=1.6, W=45.5 | 24 | 18.45 | nearst decimal |
+| 05 | lowest overweight | H=1.52, W=45.5 | 25 | 12.21509302263148 | nearst decimal |
+| 06 | highest overweight | H=1.57, W=45.5 | 30 | 18.45 | nearst decimal |
+| 07 | lowest obese | H=1.57, W=45.5 | 39 | 12.21509302263148 | nearst decimal |
+| 08 | highest obese | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
+| 09 | lowest extremely obese | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
+| 10 | highest extremely obese | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. We can add a drop-down box to select the units.
