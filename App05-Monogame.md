@@ -34,8 +34,6 @@ The majority of the marks > 70% are for a simple working game.
 # Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
 
 ![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-19%20at%2014.47.05.png)
