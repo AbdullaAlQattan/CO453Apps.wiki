@@ -56,14 +56,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |:---:|-----|------|------|------|------|
 | 01 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | Nearest decimal |
 | 02 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | Nearest decimal |
-| 03 | lowest normal | H= 1.6, W=45.5 | 18 | 0 | Nearest decimal |
-| 04 | highest normal | H=1.6, W=45.5 | 24 | 0 | Nearest decimal |
-| 05 | lowest overweight | H=1.52, W=45.5 | 25 | 0 | Nearest decimal |
-| 06 | highest overweight | H=1.57, W=45.5 | 29 | 0 | Nearest decimal |
-| 07 | lowest obese | H=1.57, W=45.5 | 30 | 0 | Nearest decimal |
-| 08 | highest obese | H=1.54, W=45.5 | 39 | 0 | Nearest decimal |
-| 09 | lowest extremely obese | H=1.54, W=45.5 | 40 | 0 | Nearest decimal |
-| 10 | highest extremely obese | H=1.52, W=45.5 | 42 | 0 | Nearest decimal |
+| 03 | lowest normal | H= 1.6, W=56.8 | 18 | 22.1 | Nearest decimal |
+| 04 | highest normal | H=1.6, W=59.1 | 24 | 23.08 | Nearest decimal |
+| 05 | lowest overweight | H=1.52, W=70.5 | 25 | 30 | Eror |
+| 06 | highest overweight | H=1.57, W=75 | 29 | 30 | Nearest decimal |
+| 07 | lowest obese | H=1.57, W=79.5 | 30 | 32.25 | Nearest decimal |
+| 08 | highest obese | H=1.54, W=84.1 | 39 | 35.46 | Eror |
+| 09 | lowest extremely obese | H=1.54, W=90.9 | 40 | 38.32 | Rounded up |
+| 10 | highest extremely obese | H=1.52, W=95.5 | 42 | 41.32 | Nearest decimal |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
