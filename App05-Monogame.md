@@ -32,7 +32,9 @@ The majority of the marks > 70% are for a simple working game.
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+
+![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/App05%20game.PNG)
+
 # Game Testing
 ## Screen Shots (16 Marks)
 
