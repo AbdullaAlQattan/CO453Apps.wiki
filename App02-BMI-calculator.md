@@ -61,6 +61,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 04 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
 | 05 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
 | 06 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
+| 07 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
+| 08 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
+| 09 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
+| 10 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. We can add a drop-down box to select the units.
