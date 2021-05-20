@@ -26,11 +26,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class I | 30.0 - 34.9 |
 | Obese Class II | 35.0 - 39.9 |
 | Obese Class III | >= 40.0 |
+
 ## Design
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
 ![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/BMI%20CLASS%20DIAGRAM%2001.PNG)
+
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -38,33 +40,31 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Inputting values
 3. Outputting results
 4. Displaying a message to BAME groups    
-
-*Please replace these examples*    
+  
 ![BMI Calculator](https://github.com/AbdullaAlQattan/CO453Apps/blob/7fec397f764c220d7c438d6e18f8ba8a3f6371d7/ConsoleAppProject/Images/Screenshot%202021-03-11%20at%2019.48.35.png)    
-### Web Screen Shots (12 Marks)
-*Please replace these examples*    
 
+### Web Screen Shots (12 Marks)  
 ![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-10%20at%2018.10.15.png)
 ![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-12%20at%2014.18.29.png)
 ![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-12%20at%2014.18.47.png)
 ![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/Screenshot%202021-05-12%20at%2014.19.05.png)
-
 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | nearst decimal |
-| 02 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | nearst decimal |
-| 03 | lowest normal | H= 1.6, W=45.5 | 18 | | nearst decimal |
-| 04 | highest normal | H=1.6, W=45.5 | 24 | 18.45 | nearst decimal |
-| 05 | lowest overweight | H=1.52, W=45.5 | 25 | 12.21509302263148 | nearst decimal |
-| 06 | highest overweight | H=1.57, W=45.5 | 29 | 18.45 | nearst decimal |
-| 07 | lowest obese | H=1.57, W=45.5 | 30 | 12.21509302263148 | nearst decimal |
-| 08 | highest obese | H=1.54, W=45.5 | 39 | 18.45 | nearst decimal |
-| 09 | lowest extremely obese | H=1.54, W=45.5 |40 | 12.21509302263148 | nearst decimal |
-| 10 | highest extremely obese | H=1.52, W=45.5 | 42 | 18.45 | nearst decimal |
+| 01 | lowest underweight | H=1.93, W=45.5 | 12 | 12.21509302263148 | Nearest decimal |
+| 02 | highest underweight | H=1.57, W=45.5 | 18 | 18.45 | Nearest decimal |
+| 03 | lowest normal | H= 1.6, W=45.5 | 18 | 0 | Nearest decimal |
+| 04 | highest normal | H=1.6, W=45.5 | 24 | 0 | Nearest decimal |
+| 05 | lowest overweight | H=1.52, W=45.5 | 25 | 0 | Nearest decimal |
+| 06 | highest overweight | H=1.57, W=45.5 | 29 | 0 | Nearest decimal |
+| 07 | lowest obese | H=1.57, W=45.5 | 30 | 0 | Nearest decimal |
+| 08 | highest obese | H=1.54, W=45.5 | 39 | 0 | Nearest decimal |
+| 09 | lowest extremely obese | H=1.54, W=45.5 | 40 | 0 | Nearest decimal |
+| 10 | highest extremely obese | H=1.52, W=45.5 | 42 | 0 | Nearest decimal |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. We can add a drop-down box to select the units.
