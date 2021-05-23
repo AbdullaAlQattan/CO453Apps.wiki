@@ -11,7 +11,6 @@ Come back from Easter with a selected game outline.   You can start the game fro
 or    
 [ App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
    
-![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
@@ -28,9 +27,52 @@ The game must contain the following general features
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (20 Marks)
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+
+![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/USECASE%20DIAGRAM.PNG)
+
+
+USE CASES:
+
+Use Case 1: Game Start
+
+The Game Start use case enables the creation of the screen by instantiating the objects spaceship, coins and asteroids.  The 5 coins are created statically upon game start.  The Asteroids are created dynamically and flow randomly right to left. Use the Arrow Keys to Start the Game.
+
+Use Case 2: Collide with coins
+
+The Spaceship when collides with the coins creates a collision sound with coins and increase the score of the spaceship by 10 points for each coin collision.
+
+Use Case 3: Collide with Asteroids
+
+The Spaceship when collides with the asteroids creates a collision sound with asteroids and decreases the health of the spaceship by 25 points for each asteroid collision.
+
+Use Case 4: Game Won
+
+The spaceship when collided with the coins if it reaches 50 points by collecting the 5 coins in the game. Then the game is declared to be Won
+
+Use Case 5: Game Lost
+
+The spaceship when collided with the Asteroids if it reaches 0 points by colliding with 4 asteroids in the game.  Then the game is declared to be Lost.
+
+Use Case 6: Game End
+
+The Game ends when the score of the space reaches 50 by collecting coins or the health of the spaceship reaches 0 by colliding with Asteroids. Press ESC to exit the Game
 # Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+
+Actors
+
+Spaceship:
+
+Space ship object can move in the galaxy forward, left, right.
+
+Coins:
+
+Coin’s object will generate a number of coins in the galaxy when the game starts.
+
+Asteroids:
+
+Asteroid’s object will generate a number of Asteroids dynamically when the game starts.
+
+
 # Game Class Diagram (20 marks)
 
 ![Screen Shot](https://github.com/AbdullaAlQattan/CO453Apps/blob/master/ConsoleAppProject/Images/App05%20game.PNG)
